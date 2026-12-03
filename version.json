@@ -1,6 +1,6 @@
 {
-  "version": "1.4.102",
-  "releaseDate": "2026-11-27",
-  "downloadUrl": "https://github.com/cgabba/RaPiDSSH_release/releases/download/v1.4.102/RaPiDSSH-v1.4.102-Portable.zip",
-  "changelog": "Novità di RaPiDSSH v1.4.102:\n\n• Fix Adattamento Automatico Finestra Generatore Password:\n  - Impostato SizeToContent=\"Height\" su PasswordGeneratorWindow per adattare esattamente l'altezza della finestra al contenuto senza spazi vuoti né scrollbar."
+  "version": "1.4.103",
+  "releaseDate": "2026-12-03",
+  "downloadUrl": "https://github.com/cgabba/RaPiDSSH_release/releases/download/v1.4.103/RaPiDSSH-v1.4.103-Portable.zip",
+  "changelog": "Novità di RaPiDSSH v1.4.103:\n\n• Miglioramenti UI Utility Ping & Rete:\n  - Ingrandito il testo dell'echo ICMP nella mini-console delle card (FontSize 12) per una lettura più chiara degli IP.\n  - Posizionato il pulsante 'IP' (testuale al posto dell'icona) tra il pulsante allarme sonoro e quello di salvataggio log per copiare rapidamente l'IP del ping."
 }
