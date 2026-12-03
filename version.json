@@ -1,6 +1,6 @@
 {
-  "version": "1.4.103",
+  "version": "1.4.104",
   "releaseDate": "2026-12-03",
-  "downloadUrl": "https://github.com/cgabba/RaPiDSSH_release/releases/download/v1.4.103/RaPiDSSH-v1.4.103-Portable.zip",
-  "changelog": "Novità di RaPiDSSH v1.4.103:\n\n• Miglioramenti UI Utility Ping & Rete:\n  - Ingrandito il testo dell'echo ICMP nella mini-console delle card (FontSize 12) per una lettura più chiara degli IP.\n  - Posizionato il pulsante 'IP' (testuale al posto dell'icona) tra il pulsante allarme sonoro e quello di salvataggio log per copiare rapidamente l'IP del ping."
+  "downloadUrl": "https://github.com/cgabba/RaPiDSSH_release/releases/download/v1.4.104/RaPiDSSH-v1.4.104-Portable.zip",
+  "changelog": "Novità di RaPiDSSH v1.4.104:\n\n• Utility Ping & Rete:\n  - Allargata la finestra flottante (1150×740) e le card host (530×285) con wrapping del log echo per evitare tagli con FontSize 12.\n  - Il pulsante 'IP' ora copia l'indirizzo IP reale risolto (da risposta ICMP o DNS) anziché il nome host.\n\n• Ricerca Server nell'Albero:\n  - Estesa la ricerca rapida anche agli indirizzi IP risolti via DNS (con risoluzione in background anche per i server in cartelle chiuse)."
 }
