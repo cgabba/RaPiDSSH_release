@@ -1,6 +1,6 @@
 {
-  "version": "1.4.105",
+  "version": "1.4.106",
   "releaseDate": "2026-12-09",
-  "downloadUrl": "https://github.com/cgabba/RaPiDSSH_release/releases/download/v1.4.105/RaPiDSSH-v1.4.105-Portable.zip",
-  "changelog": "Novità di RaPiDSSH v1.4.105:\n\n• Terminale SSH & Copia/Incolla:\n  - Risolto il bug off-by-one nella selezione testo del terminale che copiava un carattere in più rispetto a quello evidenziato.\n  - Aggiunto supporto a Ctrl+Shift+C / Ctrl+Insert per copiare la selezione e Shift+Insert per incollare, con retry automatico in caso di blocco temporaneo degli appunti.\n\n• Fluidità & Prestazioni SSH:\n  - Eliminato il polling Thread.Sleep(10) in lettura SSH passando a lettura bloccante diretta con decoder UTF-8 persistente e buffer da 64 KB.\n  - Introdotta coda asincrona di scrittura per pane e cache per riga dei DrawingGroup con cursore su layer dedicato e frame coalescing a 60 FPS."
+  "downloadUrl": "https://github.com/cgabba/RaPiDSSH_release/releases/download/v1.4.106/RaPiDSSH-v1.4.106-Portable.zip",
+  "changelog": "Novità di RaPiDSSH v1.4.106:\n\n• Utility Ping & Rete (Multi-Ping):\n  - Aggiunta l'opzione 'Risolvi hostname (-a)' per la risoluzione DNS inversa asincrona e non bloccante degli IP con cache TTL.\n  - Visualizzazione dell'hostname risolto sotto il target nella card e nei log echo/file in formato 'hostname [IP]'."
 }
