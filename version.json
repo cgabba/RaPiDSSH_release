@@ -1,6 +1,6 @@
 {
-  "version": "1.4.106",
-  "releaseDate": "2026-12-09",
-  "downloadUrl": "https://github.com/cgabba/RaPiDSSH_release/releases/download/v1.4.106/RaPiDSSH-v1.4.106-Portable.zip",
-  "changelog": "Novità di RaPiDSSH v1.4.106:\n\n• Utility Ping & Rete (Multi-Ping):\n  - Aggiunta l'opzione 'Risolvi hostname (-a)' per la risoluzione DNS inversa asincrona e non bloccante degli IP con cache TTL.\n  - Visualizzazione dell'hostname risolto sotto il target nella card e nei log echo/file in formato 'hostname [IP]'."
+  "version": "1.4.107",
+  "releaseDate": "2026-12-10",
+  "downloadUrl": "https://github.com/cgabba/RaPiDSSH_release/releases/download/v1.4.107/RaPiDSSH-v1.4.107-Portable.zip",
+  "changelog": "Novità di RaPiDSSH v1.4.107:\n\n• Generatore & Gestore Chiavi SSH Integrato:\n  - Nuova finestra SshKeyManagerWindow accessibile da Strumenti, dal click destro su un server SSH e dal pulsante '✨ Genera...' in ServerDialog.\n  - Generazione pura .NET / BouncyCastle di chiavi Ed25519 e RSA 4096-bit (con o senza passphrase) salvate nella cartella portabile ssh_keys/.\n  - Deploy automatizzato sul server remoto (~/.ssh/authorized_keys con chmod 700/600 e SELinux restorecon) più opzioni sicure per sshd_config (backup, sshd -t, verifica login a chiave prima di disabilitare password e reload)."
 }
